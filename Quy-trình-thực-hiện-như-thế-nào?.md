@@ -1,0 +1,2 @@
+Đo pH trở kháng thực quản 24 giờ là một xét nghiệm đánh giá lượng acid trào ngược lên thực quản giúp chẩn đoán và theo dõi điều trị bệnh trào ngược dạ dày thực quản. Để hiểu rõ hơn về kỹ thuật này, đối tượng chỉ định, quy trình thực hiện ra sao, bài viết này dưới sự tư vấn của bác sĩ chuyên khoa Tiêu hóa sẽ giúp mọi người nắm rõ.
+[https://hoi.edu.vn/quy-trinh-thuc-hien-nhu-the-nao/](https://hoi.edu.vn/quy-trinh-thuc-hien-nhu-the-nao/)
