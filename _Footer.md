@@ -1,0 +1,5 @@
+Đốt sóng cao tần tuyến giáp là gì?
+
+Đốt sóng cao tần tuyến giáp là phương pháp mới giúp đốt bỏ khối mô ở tuyến giáp chứa tế bào ung thư. Thủ thuật đốt sóng cao tần RFA tuyến giáp là hình thức xâm lấn tối thiểu được thực hiện bằng bởi các bác sĩ điện quang can thiệp, thường được chỉ định thay thế cho phương thức mổ mở nhân tuyến giáp truyền thống ở một số bệnh nhân.
+Trong quá trình thực hiện đốt sóng RFA, một đầu kim được nối trực tiếp vào trung tâm nhân u giáp dưới sự hỗ trợ của máy siêu âm. Dòng điện sinh ra lượng nhiệt cao 60-100 độ C ở đầu kim sẽ phá hủy các mô mục tiêu. Phần thân kim sẽ được công nghệ bơm nước làm mát do đó không ảnh hưởng tới cấu trúc mô lành cũng như phần mềm và thân kim đi qua 
+[https://hoi.edu.vn/uu-diem-nhuoc-diem-va-luu-y/](https://hoi.edu.vn/uu-diem-nhuoc-diem-va-luu-y/)
